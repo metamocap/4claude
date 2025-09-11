@@ -1,0 +1,165 @@
+# Ultra-Streamlined Face.Camera Optimization Plan
+*No budget, maximum efficiency, Cursor + Claude workflow*
+
+## Step 1: Immediate Foundation (Day 1 - 2 hours)
+
+### 1.1 Rollback Now (30 minutes)
+- **Roll back to "one newer than woo" version immediately**
+- **Run WebPageTest** to establish new baseline
+- **Check all critical pages** (home, product, collections, checkout)
+
+### 1.2 GitHub Setup (30 minutes)
+- Upload your 658KB chat log to GitHub as single file
+- Create repository for theme version control
+- **This prevents future "what changed?" mysteries**
+
+### 1.3 Documentation Setup (60 minutes)
+- **Screenshot working pages** before any changes
+- Create checklist of pages to test after each change
+- Set up simple change log
+
+## Step 2: Cursor-Powered Diagnostics (Day 1-2 - 4 hours)
+
+### 2.1 Theme File Analysis with Cursor
+**Cursor tasks (use free trial if needed):**
+```
+Cursor Prompts to Use:
+1. "Scan all .liquid files for third-party script includes and list them with file locations"
+2. "Find all JavaScript files >50KB and identify their purpose"
+3. "Locate all image references and check for missing alt tags or oversized images"
+4. "Identify unused CSS classes across all template files"
+5. "Find render-blocking script tags in theme.liquid and layout files"
+```
+
+### 2.2 Claude Analysis Integration
+- **Feed Cursor findings to Claude** for prioritized action items
+- **Upload theme files to Claude** (use file upload) for specific optimization suggestions
+- **Get specific code replacements** rather than general advice
+
+## Step 3: High-Impact Quick Wins (Day 2-3 - 6 hours)
+
+### 3.1 JavaScript Cleanup (Priority 1)
+**Use Cursor to:**
+- Identify the heaviest JS files
+- Check if upseller.js is still loading globally
+- Find and remove unused third-party scripts
+
+**Target:** Remove 500-800KB of JavaScript
+
+### 3.2 CSS Optimization (Priority 2)
+**Use Cursor + Claude workflow:**
+- Cursor scans for unused CSS
+- Claude provides optimized CSS consolidation code
+- Test on staging before applying
+
+### 3.3 Image Optimization (Priority 3)
+**Free tools only:**
+- Use Shopify's built-in image optimization
+- TinyPNG free tier (50 images/month)
+- Convert remaining JPEG to WebP via Shopify admin
+
+## Step 4: Systematic Testing (Ongoing - 1 hour per change)
+
+### 4.1 Change Protocol
+```
+Before every change:
+1. WebPageTest current state
+2. Screenshot critical pages
+3. Make single change
+4. Test all critical pages
+5. WebPageTest new state
+6. Document results
+7. Commit to GitHub
+```
+
+### 4.2 Critical Pages Checklist
+- [ ] Homepage
+- [ ] Product page (/products/facecam-iphone-hmc)
+- [ ] Collections page (/collections/accessories)
+- [ ] Cart/Checkout functionality
+- [ ] Contact forms
+- [ ] Navigation menus
+
+## Cursor + Claude Workflow Examples
+
+### Example 1: JavaScript Audit
+```
+1. Cursor: "List all <script> tags in theme.liquid with src URLs and sizes"
+2. Claude: Analyze the list and prioritize removal candidates
+3. Cursor: "Remove [specific script] and show me the exact changes"
+4. Test + measure impact
+```
+
+### Example 2: CSS Cleanup
+```
+1. Cursor: "Find CSS classes used in theme but not in any .liquid files"
+2. Claude: Review list and confirm safe-to-remove classes
+3. Cursor: "Generate optimized CSS file with unused classes removed"
+4. Test + measure impact
+```
+
+## Success Metrics & Timeline
+
+### Week 1 Targets:
+- **Size:** 1,800KB → 800KB (55% reduction)
+- **Requests:** 126 → 80 (-46 requests)
+- **Load Time:** Current → <300ms
+
+### Week 2 Targets:
+- **Size:** 800KB → 600KB (final optimization)
+- **All pages:** Functional and fast
+- **Process:** Documented and repeatable
+
+## Risk Mitigation
+
+### Low-Risk Changes (Do first):
+- Remove obviously unused scripts
+- Optimize images
+- Clean up CSS
+
+### Medium-Risk Changes (Test thoroughly):
+- Modify theme.liquid
+- Change liquid template logic
+- Remove Shopify app code
+
+### High-Risk Changes (Avoid):
+- Anything affecting checkout
+- Core functionality modifications
+- Blog page "fixes"
+
+## Emergency Protocols
+
+### If Something Breaks:
+1. **Immediate GitHub rollback**
+2. **Test critical pages checklist**
+3. **Document what broke**
+4. **Ask Claude for specific fix**
+
+### If Stuck:
+1. **Upload specific problematic files to Claude**
+2. **Describe exact issue with screenshots**
+3. **Get step-by-step resolution**
+
+## Tools Needed (All Free)
+
+### Essential:
+- **Cursor IDE** (free tier sufficient)
+- **GitHub** (free account)
+- **WebPageTest** (free)
+- **Chrome DevTools** (free)
+- **TinyPNG** (50 free compressions/month)
+
+### Optional:
+- **Cursor Pro** trial if free tier limits hit
+- **Claude Pro** if you hit message limits
+
+## Bottom Line
+
+**Phase 1:** Rollback + establish workflow (Day 1)
+**Phase 2:** Cursor diagnostics + Claude analysis (Day 2)  
+**Phase 3:** Execute top 3 optimizations only (Day 3-5)
+**Phase 4:** Measure and iterate (Week 2)
+
+**Goal:** Get to 600-800KB homepage with minimal risk and maximum measurement. No blog fixes, no complex optimizations, just systematic removal of bloat with proper version control.
+
+*Key insight: Your workflow of Cursor + Claude is perfect for this. Cursor handles file scanning and code generation, Claude handles strategy and prioritization. GitHub prevents the "what changed?" problem forever.*
